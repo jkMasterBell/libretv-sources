@@ -1,0 +1,60 @@
+{
+  "name": "LibreTV 私藏源 (7点播+2直播)",
+  "version": 2,
+  "sources": [
+    {
+      "name": "艾旦资源",
+      "url": "https://lovedan.net/api.php/provide/vod",
+      "detail": "https://lovedan.net",
+      "isAdult": false
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/provide/vod",
+      "detail": "https://360zy.com",
+      "isAdult": false
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "detail": "https://api.guangsuapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://ffzy5.tv/api.php/provide/vod",
+      "detail": "https://ffzy5.tv",
+      "isAdult": false
+    },
+    {
+      "name": "最大资源",
+      "url": "http://zuidazy.me/api.php/provide/vod",
+      "detail": "http://zuidazy.me",
+      "isAdult": false
+    },
+    {
+      "name": "爱奇艺资源",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "https://iqiyizyapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "优质资源",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "detail": "https://api.yyzy-tv.vip",
+      "isAdult": false
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "vbskycn 直播(312台)",
+      "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
+      "epg": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml"
+    },
+    {
+      "name": "iptv-org 中国(159台)",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "epg": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml"
+    }
+  ]
+}
